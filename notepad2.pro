@@ -1,0 +1,15 @@
+QT += widgets printsupport
+CONFIG += c++17
+TARGET = notepad2-linux
+SOURCES += main.cpp
+RESOURCES += assets.qrc
+LIBS += -lqscintilla2_qt5
+isEmpty(PREFIX): PREFIX = /usr/local
+target.path = $$PREFIX/bin
+desktop.files = notepad2-linux.desktop
+desktop.path = $$PREFIX/share/applications
+icon.files = assets/notepad2-linux.png
+icon.path = $$PREFIX/share/pixmaps
+license.files = LICENSE
+license.path = $$PREFIX/share/licenses/notepad2-linux
+INSTALLS += target desktop icon license

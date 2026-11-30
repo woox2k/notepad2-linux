@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Notepad2 Linux
+Comment=Edit text and source files
+Exec=notepad2-linux %f
+Icon=notepad2-linux
+Terminal=false
+Categories=Utility;TextEditor;
+MimeType=text/plain;

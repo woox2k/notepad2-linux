@@ -1,0 +1,8 @@
+/Makefile
+/.qmake.stash
+/*.o
+/qrc_*.cpp
+/notepad2-linux
+/*.pkg.tar.*
+/pkg/
+/src/

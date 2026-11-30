@@ -1,0 +1,377 @@
+C / C++	1	Comment	#008000	#FFFFFF	
+C / C++	5	Keyword	#0A246A	#FFFFFF	b
+C / C++	11	Identifier	#000000	#FFFFFF	
+C / C++	6	String	#008000	#FFFFFF	
+C / C++	7	String	#008000	#FFFFFF	
+C / C++	12	String	#008000	#FFFFFF	
+C / C++	13	String	#008000	#FFFFFF	
+C / C++	4	Number	#FF0000	#FFFFFF	
+C / C++	10	Operator	#B000B0	#FFFFFF	
+C / C++	9	Preprocessor	#FF8000	#FFFFFF	
+C#	1	Comment	#008000	#FFFFFF	
+C#	5	Keyword	#804000	#FFFFFF	b
+C#	11	Identifier	#000000	#FFFFFF	
+C#	6	String	#008000	#FFFFFF	
+C#	7	String	#008000	#FFFFFF	
+C#	12	String	#008000	#FFFFFF	
+C#	13	Verbatim String	#008000	#FFFFFF	
+C#	4	Number	#FF0000	#FFFFFF	
+C#	10	Operator	#B000B0	#FFFFFF	
+C#	9	Preprocessor	#FF8000	#FFFFFF	
+CSS	9	Comment	#646464	#FFFFFF	
+CSS	1	HTML Tag	#0A246A	#FFFFFF	b
+CSS	2	Tag-Class	#648000	#FFFFFF	
+CSS	10	Tag-Id	#648000	#FFFFFF	
+CSS	16	Tag-Attribute	#648000	#FFFFFF	i
+CSS	3	Pseudo-class/element	#B000B0	#FFFFFF	
+CSS	20	Pseudo-class/element	#B000B0	#FFFFFF	
+CSS	18	Pseudo-class/element	#B000B0	#FFFFFF	
+CSS	21	Pseudo-class/element	#B000B0	#FFFFFF	
+CSS	4	Unknown Pseudo-class	#C80000	#FFFF80	
+CSS	6	CSS Property	#FF4000	#FFFFFF	
+CSS	15	CSS Property	#FF4000	#FFFFFF	
+CSS	17	CSS Property	#FF4000	#FFFFFF	
+CSS	19	CSS Property	#FF4000	#FFFFFF	
+CSS	7	Unknown Property	#C80000	#FFFF80	
+CSS	13	String	#008000	#FFFFFF	
+CSS	14	String	#008000	#FFFFFF	
+CSS	8	Value	#3A6EA5	#FFFFFF	
+CSS	5	Operator	#B000B0	#FFFFFF	
+CSS	11	Important	#C80000	#FFFFFF	b
+CSS	12	Directive	#000000	#FFF1A8	b
+Diff	1	Comment	#008000	#FFFFFF	
+Diff	2	Command	#0A246A	#FFFFFF	b
+Diff	3	Source and Destination	#C80000	#FFF1A8	
+Diff	4	Position Setting	#0000FF	#FFFFFF	
+Diff	6	Line Addition	#000000	#C0FF60	
+Diff	5	Line Removal	#000000	#FF8060	
+Diff	7	Line Change	#000000	#99D7FF	
+HTML	1	HTML Tag	#648000	#FFFFFF	
+HTML	11	HTML Tag	#648000	#FFFFFF	
+HTML	2	HTML Unknown Tag	#C80000	#FFFF80	
+HTML	3	HTML Attribute	#FF4000	#FFFFFF	
+HTML	4	HTML Unknown Attribute	#C80000	#FFFF80	
+HTML	19	HTML Value	#3A6EA5	#FFFFFF	
+HTML	6	HTML String	#3A6EA5	#FFFFFF	
+HTML	7	HTML String	#3A6EA5	#FFFFFF	
+HTML	8	HTML Other Inside Tag	#3A6EA5	#FFFFFF	
+HTML	9	HTML Comment	#646464	#FFFFFF	
+HTML	20	HTML Comment	#646464	#FFFFFF	
+HTML	10	HTML Entity	#B000B0	#FFFFFF	
+HTML	0	HTML Element Text	#000000	#FFFFFF	
+HTML	12	XML Identifier	#881280	#FFFFFF	b
+HTML	13	XML Identifier	#881280	#FFFFFF	b
+HTML	21	SGML	#881280	#FFFFFF	
+HTML	17	CDATA	#646464	#FFFFFF	
+HTML	15	ASP Start Tag	#000080	#FFFFFF	b
+HTML	16	ASP Start Tag	#000080	#FFFFFF	b
+HTML	18	PHP Start Tag	#000080	#FFFFFF	b
+HTML	118	PHP Default	#000000	#FFFFFF	
+HTML	124	PHP Comment	#FF8000	#FFFFFF	
+HTML	125	PHP Comment	#FF8000	#FFFFFF	
+HTML	121	PHP Keyword	#A46000	#FFFFFF	b
+HTML	119	PHP String	#008000	#FFFFFF	
+HTML	120	PHP Simple String	#008000	#FFFFFF	
+HTML	122	PHP Number	#FF0000	#FFFFFF	
+HTML	127	PHP Operator	#B000B0	#FFFFFF	
+HTML	123	PHP Variable	#000080	#FFFFFF	i
+HTML	126	PHP String Variable	#000080	#FFFFFF	i
+HTML	104	PHP Complex Variable	#000080	#FFFFFF	i
+HTML	41	JS Default	#000000	#FFFFFF	
+HTML	40	JS Default	#000000	#FFFFFF	
+HTML	42	JS Comment	#646464	#FFFFFF	
+HTML	43	JS Comment	#646464	#FFFFFF	
+HTML	44	JS Comment	#646464	#FFFFFF	
+HTML	47	JS Keyword	#A46000	#FFFFFF	b
+HTML	46	JS Identifier	#000000	#FFFFFF	
+HTML	48	JS String	#008000	#FFFFFF	
+HTML	49	JS String	#008000	#FFFFFF	
+HTML	51	JS String	#008000	#FFFFFF	
+HTML	52	JS Regex	#006633	#FFF1A8	
+HTML	45	JS Number	#FF0000	#FFFFFF	
+HTML	50	JS Symbols	#B000B0	#FFFFFF	
+HTML	56	ASP JS Default	#000000	#FFFFFF	
+HTML	55	ASP JS Default	#000000	#FFFFFF	
+HTML	57	ASP JS Comment	#646464	#FFFFFF	
+HTML	58	ASP JS Comment	#646464	#FFFFFF	
+HTML	59	ASP JS Comment	#646464	#FFFFFF	
+HTML	62	ASP JS Keyword	#A46000	#FFFFFF	b
+HTML	61	ASP JS Identifier	#000000	#FFFFFF	
+HTML	63	ASP JS String	#008000	#FFFFFF	
+HTML	64	ASP JS String	#008000	#FFFFFF	
+HTML	66	ASP JS String	#008000	#FFFFFF	
+HTML	67	ASP JS Regex	#006633	#FFF1A8	
+HTML	60	ASP JS Number	#FF0000	#FFFFFF	
+HTML	65	ASP JS Symbols	#B000B0	#FFFFFF	
+HTML	71	VBS Default	#000000	#FFFFFF	
+HTML	70	VBS Default	#000000	#FFFFFF	
+HTML	72	VBS Comment	#646464	#FFFFFF	
+HTML	74	VBS Keyword	#B000B0	#FFFFFF	b
+HTML	76	VBS Identifier	#000000	#FFFFFF	
+HTML	75	VBS String	#008000	#FFFFFF	
+HTML	77	VBS String	#008000	#FFFFFF	
+HTML	73	VBS Number	#FF0000	#FFFFFF	
+HTML	81	ASP VBS Default	#000000	#FFFFFF	
+HTML	80	ASP VBS Default	#000000	#FFFFFF	
+HTML	82	ASP VBS Comment	#646464	#FFFFFF	
+HTML	84	ASP VBS Keyword	#B000B0	#FFFFFF	b
+HTML	86	ASP VBS Identifier	#000000	#FFFFFF	
+HTML	85	ASP VBS String	#008000	#FFFFFF	
+HTML	87	ASP VBS String	#008000	#FFFFFF	
+HTML	83	ASP VBS Number	#FF0000	#FFFFFF	
+INI / Properties	1	Comment	#008000	#FFFFFF	
+INI / Properties	2	Section	#000000	#FFD24D	b
+INI / Properties	3	Assignment	#FF0000	#FFFFFF	
+INI / Properties	4	Default Value	#FF0000	#FFFFFF	
+Java	1	Comment	#646464	#FFFFFF	
+Java	5	Keyword	#A46000	#FFFFFF	b
+Java	11	Identifier	#000000	#FFFFFF	
+Java	6	String	#008000	#FFFFFF	
+Java	7	String	#008000	#FFFFFF	
+Java	12	String	#008000	#FFFFFF	
+Java	13	String	#008000	#FFFFFF	
+Java	14	Regex	#006633	#FFF1A8	
+Java	4	Number	#FF0000	#FFFFFF	
+Java	10	Operator	#B000B0	#FFFFFF	
+JavaScript	1	Comment	#646464	#FFFFFF	
+JavaScript	5	Keyword	#A46000	#FFFFFF	b
+JavaScript	11	Identifier	#000000	#FFFFFF	
+JavaScript	6	String	#008000	#FFFFFF	
+JavaScript	7	String	#008000	#FFFFFF	
+JavaScript	12	String	#008000	#FFFFFF	
+JavaScript	13	String	#008000	#FFFFFF	
+JavaScript	14	Regex	#006633	#FFF1A8	
+JavaScript	4	Number	#FF0000	#FFFFFF	
+JavaScript	10	Operator	#B000B0	#FFFFFF	
+Makefile	1	Comment	#008000	#FFFFFF	
+Makefile	3	Identifier	#003CE6	#FFFFFF	
+Makefile	9	Identifier	#003CE6	#FFFFFF	
+Makefile	4	Operator	#000000	#FFFFFF	
+Makefile	5	Target	#003CE6	#FFC000	
+Makefile	2	Preprocessor	#FF8000	#FFFFFF	
+Pascal	2	Comment	#646464	#FFFFFF	
+Pascal	3	Comment	#646464	#FFFFFF	
+Pascal	4	Comment	#646464	#FFFFFF	
+Pascal	9	Keyword	#800080	#FFFFFF	b
+Pascal	1	Identifier	#000000	#FFFFFF	
+Pascal	10	String	#008000	#FFFFFF	
+Pascal	12	String	#008000	#FFFFFF	
+Pascal	11	String	#008000	#FFFFFF	
+Pascal	7	Number	#FF0000	#FFFFFF	
+Pascal	8	Number	#FF0000	#FFFFFF	
+Pascal	13	Operator	#000000	#FFFFFF	b
+Pascal	14	Inline Asm	#0000FF	#FFFFFF	
+Pascal	5	Preprocessor	#FF00FF	#FFFFFF	
+Pascal	6	Preprocessor	#FF00FF	#FFFFFF	
+Perl	2	Comment	#646464	#FFFFFF	
+Perl	5	Keyword	#804000	#FFFFFF	b
+Perl	11	Identifier	#000000	#FFFFFF	
+Perl	6	String double quoted	#008000	#FFFFFF	
+Perl	7	String single quoted	#008000	#FFFFFF	
+Perl	4	Number	#FF0000	#FFFFFF	
+Perl	10	Operator	#000000	#FFFFFF	b
+Perl	12	Scalar $var	#0A246A	#FFFFFF	
+Perl	13	Array @var	#003CE6	#FFFFFF	
+Perl	14	Hash %var	#B000B0	#FFFFFF	
+Perl	15	Symbol table *var	#3A6EA5	#FFFFFF	
+Perl	17	Regex /re/ or m{re}	#006633	#FFF1A8	
+Perl	18	Substitution s/re/ore/	#006633	#FFF1A8	
+Perl	20	Back ticks	#E24000	#FFF1A8	
+Perl	22	Here-doc (delimiter)	#648000	#FFFFFF	
+Perl	23	Here-doc (single quoted, q)	#648000	#FFFFFF	
+Perl	24	Here-doc (double quoted, qq)	#648000	#FFFFFF	
+Perl	25	Here-doc (back ticks, qx)	#E24000	#FFF1A8	
+Perl	26	Single quoted string (generic, q)	#008000	#FFFFFF	
+Perl	27	Double quoted string (qq)	#008000	#FFFFFF	
+Perl	28	Back ticks (qx)	#E24000	#FFF1A8	
+Perl	29	Regex (qr)	#006633	#FFF1A8	
+Perl	30	Array (qw)	#003CE6	#FFFFFF	
+Perl	40	Prototype	#800080	#FFE2FF	
+Perl	41	Format identifier	#648000	#FFF1A8	b
+Perl	42	Format body	#648000	#FFF1A8	
+Perl	3	POD (common)	#A46000	#FFFFC0	
+Perl	31	POD (verbatim)	#A46000	#FFFFC0	
+Perl	21	Data section	#A46000	#FFFFC0	
+Perl	1	Parsing error	#C80000	#FFFF80	
+Python	1	Comment	#880000	#FFFFFF	
+Python	12	Comment	#880000	#FFFFFF	
+Python	5	Keyword	#000088	#FFFFFF	
+Python	11	Identifier	#000000	#FFFFFF	
+Python	3	String double quoted	#008800	#FFFFFF	
+Python	13	String double quoted	#008800	#FFFFFF	
+Python	4	String single quoted	#008800	#FFFFFF	
+Python	7	String triple double quotes	#008800	#FFFFFF	
+Python	6	String triple single quotes	#008800	#FFFFFF	
+Python	2	Number	#FF4000	#FFFFFF	
+Python	10	Operator	#666600	#FFFFFF	b
+Python	9	Function name	#660066	#FFFFFF	
+Python	8	Class name	#660066	#FFFFFF	
+SQL	1	Comment	#505050	#FFFFFF	
+SQL	5	Keyword	#800080	#FFFFFF	b
+SQL	6	String	#008000	#FFF1A8	
+SQL	7	String	#008000	#FFF1A8	
+SQL	11	Identifier	#800080	#FFFFFF	
+SQL	23	Quoted Identifier	#800080	#FFCCFF	
+SQL	4	Number	#FF0000	#FFFFFF	
+SQL	10	Operator	#800080	#FFFFFF	b
+Windows Batch	1	Comment	#008000	#FFFFFF	
+Windows Batch	2	Keyword	#0A246A	#FFFFFF	b
+Windows Batch	6	Identifier	#003CE6	#FFF1A8	
+Windows Batch	7	Operator	#000000	#FFFFFF	
+Windows Batch	5	Command	#000000	#FFFFFF	b
+Windows Batch	4	Command	#000000	#FFFFFF	b
+Windows Batch	3	Label	#C80000	#F4F4F4	
+XML	1	XML Tag	#881280	#FFFFFF	
+XML	2	XML Tag	#881280	#FFFFFF	
+XML	11	XML Tag	#881280	#FFFFFF	
+XML	3	XML Attribute	#994500	#FFFFFF	
+XML	4	XML Attribute	#994500	#FFFFFF	
+XML	19	XML Value	#1A1AA6	#FFFFFF	
+XML	6	XML String	#1A1AA6	#FFFFFF	
+XML	7	XML String	#1A1AA6	#FFFFFF	
+XML	8	XML Other Inside Tag	#1A1AA6	#FFFFFF	
+XML	9	XML Comment	#646464	#FFFFFF	
+XML	20	XML Comment	#646464	#FFFFFF	
+XML	10	XML Entity	#B000B0	#FFFFFF	
+XML	0	XML Element Text	#000000	#FFFFFF	
+XML	12	XML Identifier	#881280	#FFFFFF	b
+XML	13	XML Identifier	#881280	#FFFFFF	b
+XML	21	SGML	#881280	#FFFFFF	
+XML	17	CDATA	#646464	#FFFFFF	
+Shell Script	2	Comment	#880000	#FFFFFF	
+Shell Script	4	Keyword	#000088	#FFFFFF	b
+Shell Script	5	String	#008800	#FFFFFF	
+Shell Script	6	String	#008800	#FFFFFF	
+Shell Script	13	String	#008800	#FFFFFF	
+Shell Script	3	Number	#FF4000	#FFFFFF	
+Shell Script	7	Operator	#666600	#FFFFFF	b
+Shell Script	9	Variable	#000080	#FFFFFF	i
+Shell Script	10	Variable	#000080	#FFFFFF	i
+Shell Script	11	Special	#B000B0	#FFFFFF	
+Shell Script	12	Special	#B000B0	#FFFFFF	
+Shell Script	1	Error	#AA0000	#FFFFFF	b
+Rust	1	Comment	#880000	#FFFFFF	
+Rust	2	Comment	#880000	#FFFFFF	
+Rust	3	Comment	#880000	#FFFFFF	
+Rust	4	Comment	#880000	#FFFFFF	
+Rust	6	Keyword	#000088	#FFFFFF	b
+Rust	7	Type	#660066	#FFFFFF	
+Rust	5	Number	#FF4000	#FFFFFF	
+Rust	13	String	#008800	#FFFFFF	
+Rust	14	String	#008800	#FFFFFF	
+Rust	15	String	#008800	#FFFFFF	
+Rust	21	String	#008800	#FFFFFF	
+Rust	22	String	#008800	#FFFFFF	
+Rust	23	String	#008800	#FFFFFF	
+Rust	24	String	#008800	#FFFFFF	
+Rust	25	String	#008800	#FFFFFF	
+Rust	16	Operator	#666600	#FFFFFF	b
+Rust	18	Special	#B000B0	#FFFFFF	
+Rust	19	Special	#B000B0	#FFFFFF	
+Rust	20	Error	#AA0000	#FFFFFF	b
+PowerShell	1	Comment	#880000	#FFFFFF	
+PowerShell	13	Comment	#880000	#FFFFFF	
+PowerShell	16	Comment	#880000	#FFFFFF	
+PowerShell	8	Keyword	#000088	#FFFFFF	b
+PowerShell	9	Name	#3A6EA5	#FFFFFF	
+PowerShell	10	Name	#3A6EA5	#FFFFFF	
+PowerShell	11	Name	#3A6EA5	#FFFFFF	
+PowerShell	2	String	#008800	#FFFFFF	
+PowerShell	3	String	#008800	#FFFFFF	
+PowerShell	14	String	#008800	#FFFFFF	
+PowerShell	15	String	#008800	#FFFFFF	
+PowerShell	4	Number	#FF4000	#FFFFFF	
+PowerShell	6	Operator	#666600	#FFFFFF	b
+PowerShell	5	Variable	#000080	#FFFFFF	i
+Go	1	Comment	#880000	#FFFFFF	
+Go	2	Comment	#880000	#FFFFFF	
+Go	3	Comment	#880000	#FFFFFF	
+Go	15	Comment	#880000	#FFFFFF	
+Go	5	Keyword	#000088	#FFFFFF	b
+Go	16	Type	#660066	#FFFFFF	
+Go	6	String	#008800	#FFFFFF	
+Go	7	String	#008800	#FFFFFF	
+Go	20	String	#008800	#FFFFFF	
+Go	13	String	#008800	#FFFFFF	
+Go	4	Number	#FF4000	#FFFFFF	
+Go	10	Operator	#666600	#FFFFFF	b
+Kotlin	1	Comment	#880000	#FFFFFF	
+Kotlin	2	Comment	#880000	#FFFFFF	
+Kotlin	3	Comment	#880000	#FFFFFF	
+Kotlin	15	Comment	#880000	#FFFFFF	
+Kotlin	5	Keyword	#000088	#FFFFFF	b
+Kotlin	6	String	#008800	#FFFFFF	
+Kotlin	7	String	#008800	#FFFFFF	
+Kotlin	20	String	#008800	#FFFFFF	
+Kotlin	13	String	#008800	#FFFFFF	
+Kotlin	21	String	#008800	#FFFFFF	
+Kotlin	4	Number	#FF4000	#FFFFFF	
+Kotlin	10	Operator	#666600	#FFFFFF	b
+JSON	6	Comment	#880000	#FFFFFF	
+JSON	7	Comment	#880000	#FFFFFF	
+JSON	11	Keyword	#000088	#FFFFFF	b
+JSON	12	Keyword	#000088	#FFFFFF	b
+JSON	2	String	#008800	#FFFFFF	
+JSON	1	Number	#FF4000	#FFFFFF	
+JSON	8	Operator	#666600	#FFFFFF	b
+JSON	4	Name	#3A6EA5	#FFFFFF	
+JSON	9	Name	#3A6EA5	#FFFFFF	
+JSON	10	Name	#3A6EA5	#FFFFFF	
+JSON	5	Special	#B000B0	#FFFFFF	
+JSON	13	Error	#AA0000	#FFFFFF	b
+JSON	3	Error	#AA0000	#FFFFFF	b
+YAML	1	Comment	#880000	#FFFFFF	
+YAML	3	Keyword	#000088	#FFFFFF	b
+YAML	7	String	#008800	#FFFFFF	
+YAML	4	Number	#FF4000	#FFFFFF	
+YAML	2	Name	#3A6EA5	#FFFFFF	
+YAML	5	Special	#B000B0	#FFFFFF	
+YAML	6	Special	#B000B0	#FFFFFF	
+YAML	9	Operator	#666600	#FFFFFF	b
+YAML	8	Error	#AA0000	#FFFFFF	b
+CMake	1	Comment	#880000	#FFFFFF	
+CMake	5	Keyword	#000088	#FFFFFF	b
+CMake	9	Keyword	#000088	#FFFFFF	b
+CMake	10	Keyword	#000088	#FFFFFF	b
+CMake	11	Keyword	#000088	#FFFFFF	b
+CMake	12	Keyword	#000088	#FFFFFF	b
+CMake	2	String	#008800	#FFFFFF	
+CMake	3	String	#008800	#FFFFFF	
+CMake	4	String	#008800	#FFFFFF	
+CMake	14	Number	#FF4000	#FFFFFF	
+CMake	7	Variable	#000080	#FFFFFF	i
+CMake	13	Variable	#000080	#FFFFFF	i
+CMake	8	Name	#3A6EA5	#FFFFFF	
+CMake	6	Name	#3A6EA5	#FFFFFF	
+Markdown	6	Title	#000088	#FFFFFF	b
+Markdown	7	Title	#000088	#FFFFFF	b
+Markdown	8	Title	#000088	#FFFFFF	b
+Markdown	9	Title	#000088	#FFFFFF	b
+Markdown	10	Title	#000088	#FFFFFF	b
+Markdown	11	Title	#000088	#FFFFFF	b
+Markdown	2	Bold	#000000	#FFFFFF	b
+Markdown	3	Bold	#000000	#FFFFFF	b
+Markdown	4	Italic	#000000	#FFFFFF	i
+Markdown	5	Italic	#000000	#FFFFFF	i
+Markdown	19	String	#008800	#FFFFFF	
+Markdown	20	String	#008800	#FFFFFF	
+Markdown	21	String	#008800	#FFFFFF	
+Markdown	18	Link	#3A6EA5	#FFFFFF	u
+Markdown	15	Special	#B000B0	#FFFFFF	
+Markdown	17	Special	#B000B0	#FFFFFF	
+Markdown	13	Special	#B000B0	#FFFFFF	
+Markdown	14	Special	#B000B0	#FFFFFF	
+Lua	1	Comment	#880000	#FFFFFF	
+Lua	2	Comment	#880000	#FFFFFF	
+Lua	3	Comment	#880000	#FFFFFF	
+Lua	5	Keyword	#000088	#FFFFFF	b
+Lua	6	String	#008800	#FFFFFF	
+Lua	7	String	#008800	#FFFFFF	
+Lua	8	String	#008800	#FFFFFF	
+Lua	4	Number	#FF4000	#FFFFFF	
+Lua	10	Operator	#666600	#FFFFFF	b
+Lua	13	Name	#3A6EA5	#FFFFFF	
+Lua	14	Name	#3A6EA5	#FFFFFF	
+Lua	15	Name	#3A6EA5	#FFFFFF	
+Lua	20	Name	#3A6EA5	#FFFFFF	
+Lua	12	Error	#AA0000	#FFFFFF	b
