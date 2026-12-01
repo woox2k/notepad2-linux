@@ -438,6 +438,16 @@ private:
             auto chosen = QFontDialog::getFont(&ok, font, this);
             if (ok) { font = chosen; settings.setValue("font", font); setScheme(scheme); }
         });
+        action(view, "Editor &Background…", "", [this] {
+            const auto chosen = QColorDialog::getColor(editorBackground(), this, "Editor Background");
+            if (!chosen.isValid()) return;
+            settings.setValue("editorBackground", chosen.name());
+            setScheme(scheme);
+        });
+        action(view, "Reset Editor Background", "", [this] {
+            settings.remove("editorBackground");
+            setScheme(scheme);
+        });
         if (settings.contains("font")) font = settings.value("font").value<QFont>();
         auto marks = view->addMenu("&Bookmarks");
         action(marks, "Toggle Bookmark", "Ctrl+F2", [this] {
@@ -574,14 +584,28 @@ private:
         return 0;
     }
 
+    QColor editorBackground() const
+    {
+        const QColor chosen(settings.value("editorBackground").toString());
+        return chosen.isValid() ? chosen : QColor(Qt::white);
+    }
+
     void setScheme(int index)
     {
         scheme = index;
         auto previous = activeLexer;
         auto create = schemes[index].create;
         activeLexer = create ? create(edit) : nullptr;
+        const QColor background = editorBackground();
         if (activeLexer) {
             activeLexer->setDefaultFont(font);
+            if (background != Qt::white) {
+                activeLexer->setDefaultPaper(background);
+                for (int style = 0; style <= Editor::STYLE_MAX; ++style) {
+                    if (!activeLexer->description(style).isEmpty() && activeLexer->paper(style) == Qt::white)
+                        activeLexer->setPaper(background, style);
+                }
+            }
             activeLexer->setFont(font);
             for (const auto &style : originalStyles()) {
                 const int number = style[1].toInt();
@@ -591,10 +615,12 @@ private:
                 styledFont.setUnderline(style[5].contains('u'));
                 activeLexer->setFont(styledFont, number);
                 activeLexer->setColor(QColor(settings.value(styleKey(number), style[3]).toString()), number);
-                activeLexer->setPaper(QColor(style[4]), number);
+                const QColor paper(style[4]);
+                activeLexer->setPaper(paper == Qt::white ? background : paper, number);
             }
         }
         edit->setLexer(activeLexer);
+        if (!activeLexer) edit->setPaper(background);
         edit->setFont(font);
         edit->setMarginsFont(font);
         delete previous;
@@ -980,7 +1006,7 @@ int main(int argc, char **argv)
     QApplication app(argc, argv);
     app.setOrganizationName("Notepad2Linux");
     app.setApplicationName("Notepad2 Linux");
-    app.setApplicationVersion("0.2.0");
+    app.setApplicationVersion("0.2.1");
     QCommandLineParser arguments;
     arguments.setApplicationDescription("A single-document Linux port of Notepad2.");
     arguments.addHelpOption();

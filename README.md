@@ -18,7 +18,7 @@ makepkg -si
 
 All dependencies come from Arch's official repositories. If the bundle includes
 a prebuilt package for your architecture, install it with
-`sudo pacman -U ./notepad2-linux-0.2.0-1-x86_64.pkg.tar.zst`.
+`sudo pacman -U ./notepad2-linux-0.2.1-1-x86_64.pkg.tar.zst`.
 Launch **Notepad2 Linux** from the desktop menu or run `notepad2-linux [file]`.
 
 ## Build from source elsewhere
@@ -46,6 +46,11 @@ desktop entry. Qt and QScintilla are dynamically linked.
   line numbers, whitespace and line endings, and persistent view settings.
 - Find and replace, line navigation, line moves and duplication, sorting,
   comment toggling, and whitespace cleanup.
+
+Choose **View → Editor Background…** to set a saved colour for the editing
+area. The colour applies to plain text and syntax schemes. Special backgrounds
+for tokens such as diff additions remain visible. Use
+**View → Reset Editor Background** to restore white.
 
 ## Syntax schemes
 

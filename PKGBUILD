@@ -1,5 +1,5 @@
 pkgname=notepad2-linux
-pkgver=0.2.0
+pkgver=0.2.1
 pkgrel=1
 pkgdesc='Lightweight single-document text editor based on Notepad2'
 arch=('x86_64')
@@ -7,7 +7,7 @@ url='https://www.flos-freeware.ch/notepad2.html'
 license=('BSD-3-Clause')
 depends=('glibc' 'gcc-libs' 'qt5-base' 'qscintilla-qt5')
 source=("$pkgname-$pkgver.tar.gz")
-sha256sums=('a101ec5c0332af3417d89bb12898db8eb801c9f05a1b982b1f9c3b7094ea95fc')
+sha256sums=('2a8cdc7c249068db3d48eaa37924fc65588d502ca4a19328aaed01e31268e516')
 
 build() {
   cd "$srcdir/$pkgname-$pkgver"
